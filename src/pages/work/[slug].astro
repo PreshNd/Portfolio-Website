@@ -216,6 +216,20 @@ const d = entry.data;
     letter-spacing: 0.2em;
     color: var(--accent-warm);
   }
+  /* Optional group label inside a section, e.g. two sets of decisions. */
+  .case-body :global(h3) {
+    margin-top: var(--space-6);
+    margin-bottom: var(--space-3);
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent-strong);
+  }
+  .case-body :global(h2 + h3) {
+    margin-top: var(--space-4);
+  }
   .case-body :global(p),
   .case-body :global(li) {
     font-size: var(--step-0);
